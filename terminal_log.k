@@ -1,7 +1,7 @@
 namespace terminal_log;
 
 import std;
-import .internal.core;
+import .internal.terminal_log_core;
 
 struct LogRing {
     cap:       i64 = 8,
@@ -37,7 +37,7 @@ fn append_line(log: LogRing&, level: i64) -> AppendResult {
     } else {
         log.stored += 1;
     }
-    let vis = core::passes_filter(level, log.min_level);
+    let vis = terminal_log_core::passes_filter(level, log.min_level);
     if vis { log.matched += 1; }
     return AppendResult { ok: true, rc: 0, stored: log.stored, evicted: ev, visible: vis };
 }
