@@ -1,6 +1,6 @@
 # k-terminal-log
 
-K1255 · 日志阅读器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1255 · 日志阅读器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端日志环形阅读器缓冲，按固定容量追加日志行、覆盖最旧记录并按级别过滤计数。
 
@@ -11,7 +11,7 @@ K1255 · 日志阅读器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_log;`：
 
 ```sh
-k add kense-labs/k-terminal-log --version "^0.1.0"
+k add kense-labs/k-terminal-log --version "^0.1.1"
 k lock
 k audit
 ```
