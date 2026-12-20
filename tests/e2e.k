@@ -13,5 +13,8 @@ fn main() {
     let bad = terminal_log::append_line(lr, 9);
     assert(!bad.ok && bad.rc == 1);
     assert(terminal_log::log_diagnostic(bad.rc) == "invalid_log_ring_or_level");
+    assert(terminal_log::log_diagnostic(0) == "ok");
+    assert(terminal_log::log_diagnostic(1) == "invalid_log_ring_or_level");
+    assert(terminal_log::log_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
